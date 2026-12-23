@@ -63,9 +63,9 @@ docker images
 12.1: Login to DockerHub
 docker login
 12.2: Tag Image
-docker tag it-career-api vikas4cloud/it-career-api:latest
+docker tag it-career-api amrut1991/it-career-api:latest
 12.3: Push Image
-docker push vikas4cloud/it-career-api:latest
+docker push amrut1991/it-career-api:latest
 
 go to AWS IAM create user provide the Admin permison generate the Accesskey and secret key 
 
